@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #111317;
+    color: #e5e7eb;
+    user-select: none;
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+/* Custom RediWM amber scrollbar */
+.rediwm-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.rediwm-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.rediwm-scroll::-webkit-scrollbar-thumb {
+  background: rgba(217, 130, 43, 0.55);
+  border-radius: 9999px;
+}
+
+.rediwm-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(217, 130, 43, 0.85);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

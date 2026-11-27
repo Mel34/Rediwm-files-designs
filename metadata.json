@@ -1,0 +1,6 @@
+{
+  "name": "RediWM Files — Places & Bookmarks Prototype",
+  "description": "Interactive UI prototype for RediWM Files exploring Home/Trash/Recent layouts, padlock-gated Places reordering & custom bookmarks, drag-and-drop file operations, and directory tree integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
